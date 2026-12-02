@@ -7,7 +7,7 @@ class Calculater {
         return c;
     }
 
-    public int sub(int a1, int b1) {
+    public int sub(int a1, int a2) {
         int c1 = a1 + b1;
         System.out.println(c1);
         System.out.println("Hello world");
@@ -18,6 +18,5 @@ class Calculater {
         Calculater c = new Calculater();
         c.add(6, 9, 15);
         c.sub(10, 20);
-
     }
 }
